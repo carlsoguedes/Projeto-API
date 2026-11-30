@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #12161C;
+  color: #7BA7D7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #242C38;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  width: 100%;
+  flex: 1;
+}
+
+#filtros {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#busca {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#regiao {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#mensagem {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.card-info {
+  padding: 15px;
+}
+
+.card-info h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card-info p {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.voltar {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.voltar:hover {
+  background-color: #1a252f;
+}
+
+.detalhes {
+  display: flex;
+  gap: 40px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.detalhes img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+}
+
+.detalhes h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.detalhes p {
+  margin-bottom: 8px;
+}
+
+.erro {
+  background-color: #fdecea;
+  color: #a12622;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.erro button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #a12622;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.vazio {
+  text-align: center;
+  margin-top: 30px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #2c3e50;
+  color: white;
+}
+
+footer a {
+  color: #7fb3e6;
+}
+
+@media (max-width: 700px) {
+  #filtros {
+    flex-direction: column;
+  }
+
+  .detalhes {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+}

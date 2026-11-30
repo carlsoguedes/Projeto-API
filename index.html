@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorador de Países</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Explorador de Países</h1>
+  </header>
+
+  <main>
+    <div id="filtros">
+      <input type="text" id="busca" placeholder="Buscar país...">
+      <select id="regiao">
+        <option value="">Todas as regiões</option>
+        <option value="Africa">África</option>
+        <option value="Americas">Américas</option>
+        <option value="Asia">Ásia</option>
+        <option value="Europe">Europa</option>
+        <option value="Oceania">Oceania</option>
+      </select>
+    </div>
+
+    <p id="mensagem"></p>
+
+    <div id="conteudo"></div>
+  </main>
+
+  <footer>
+    <p>Dados da API <a href="https://restcountries.com" target="_blank">REST Countries</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
